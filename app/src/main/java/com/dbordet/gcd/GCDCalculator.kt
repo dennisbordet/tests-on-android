@@ -4,5 +4,5 @@ class GCDCalculator {
     fun calculateGcd(
         a: Int,
         b: Int,
-    ): Int = 0
+    ): Int = if (b == 0) a else calculateGcd(b, a % b)
 }
