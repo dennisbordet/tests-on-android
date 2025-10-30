@@ -1,4 +1,4 @@
-package com.dbordet.gcd
+package com.dbordet.gcd.ui.gcd
 
 data class GCDState(
     val number1: String = "",
