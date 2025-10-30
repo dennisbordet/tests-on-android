@@ -10,12 +10,12 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.collectAsState
 import androidx.compose.ui.Modifier
 import com.dbordet.gcd.ui.gcd.GcdScreen
-import com.dbordet.gcd.ui.gcd.MainViewModel
+import com.dbordet.gcd.ui.gcd.GCDViewModel
 import com.dbordet.gcd.ui.theme.GCDTestTheme
 import org.koin.androidx.viewmodel.ext.android.viewModel
 
 class MainActivity : ComponentActivity() {
-    private val viewModel: MainViewModel by viewModel()
+    private val viewModel: GCDViewModel by viewModel()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
