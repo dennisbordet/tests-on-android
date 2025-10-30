@@ -1,7 +1,7 @@
 package com.dbordet.gcd
 
 import com.dbordet.gcd.domain.GCDCalculator
-import com.dbordet.gcd.ui.gcd.MainViewModel
+import com.dbordet.gcd.ui.gcd.GCDViewModel
 import io.mockk.mockkClass
 import org.junit.Rule
 import org.junit.Test
@@ -13,14 +13,14 @@ import org.koin.test.inject
 import org.koin.test.mock.MockProviderRule
 import org.koin.test.mock.declareMock
 
-class MainViewModelTest : KoinTest {
+class GCDViewModelTest : KoinTest {
     @get:Rule
     val koinTestRule =
         KoinTestRule.create {
             modules(
                 module {
                     declareMock<GCDCalculator>()
-                    factoryOf(::MainViewModel)
+                    factoryOf(::GCDViewModel)
                 },
             )
         }
@@ -31,7 +31,7 @@ class MainViewModelTest : KoinTest {
     @Test
     fun `GIVEN  WHEN  THEN `() {
         // Given
-        val viewModel by inject<MainViewModel>()
+        val viewModel by inject<GCDViewModel>()
         // When
         // Then
     }
