@@ -81,9 +81,6 @@ fun PreviewGcdScreenWithNumbers() {
         GcdScreen(
             state = GCDState(number1 = "12", number2 = "8"),
             event = {},
-            Modifier.background(
-                Color.Cyan,
-            ),
         )
     }
 }
