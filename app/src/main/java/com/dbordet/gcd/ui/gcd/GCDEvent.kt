@@ -1,4 +1,4 @@
-package com.dbordet.gcd
+package com.dbordet.gcd.ui.gcd
 
 sealed class GCDEvent {
     data class Number1Changed(

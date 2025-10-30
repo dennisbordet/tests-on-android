@@ -1,5 +1,7 @@
 package com.dbordet.gcd
 
+import com.dbordet.gcd.domain.GCDCalculator
+import com.dbordet.gcd.ui.gcd.MainViewModel
 import io.mockk.mockkClass
 import org.junit.Rule
 import org.junit.Test

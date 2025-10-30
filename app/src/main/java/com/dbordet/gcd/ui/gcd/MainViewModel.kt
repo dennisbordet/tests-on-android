@@ -1,6 +1,8 @@
-package com.dbordet.gcd
+package com.dbordet.gcd.ui.gcd
 
 import androidx.lifecycle.ViewModel
+import com.dbordet.gcd.domain.GCDCalculator
+import com.dbordet.gcd.ui.gcd.GCDEvent
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.update

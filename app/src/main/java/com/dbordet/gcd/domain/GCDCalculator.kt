@@ -1,4 +1,4 @@
-package com.dbordet.gcd
+package com.dbordet.gcd.domain
 
 class GCDCalculator {
     fun calculateGcd(

@@ -1,4 +1,4 @@
-package com.dbordet.gcd
+package com.dbordet.gcd.ui.gcd
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -19,6 +19,7 @@ import androidx.compose.ui.semantics.testTagsAsResourceId
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import com.dbordet.gcd.ui.gcd.GCDEvent
 import com.dbordet.gcd.ui.theme.GCDTestTheme
 
 @Composable
