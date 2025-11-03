@@ -8,8 +8,9 @@ import kotlinx.coroutines.flow.update
 
 class GCDViewModel(
     private val gcdCalculator: GCDCalculator,
+    initialGCDState: GCDState
 ) : ViewModel() {
-    private val _state: MutableStateFlow<GCDState> = MutableStateFlow(GCDState())
+    private val _state: MutableStateFlow<GCDState> = MutableStateFlow(initialGCDState)
     val state: StateFlow<GCDState> = _state
 
     fun handleEvent(event: GCDEvent) {
